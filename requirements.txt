@@ -1,0 +1,9 @@
+# MBCT Core runtime
+PyQt6>=6.5,<7
+numpy>=1.24,<2.0
+scipy>=1.10,<2
+pandas>=2.0,<3
+matplotlib>=3.7,<4
+nibabel>=5.0,<5.5  # 5.5 requires NumPy 2; Core retains NumPy <2
+nilearn>=0.10,<0.11
+cbig_network_correspondence==0.3.3

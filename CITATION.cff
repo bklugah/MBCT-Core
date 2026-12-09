@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "MBCT Core"
+message: "Cite the software release actually used, together with the underlying methods and data resources."
+type: software
+authors:
+  - family-names: "Klugah-Brown"
+    given-names: "Benjamin"
+    email: "bklugah@gmail.com"
+repository-code: "https://github.com/bklugah/MBCT-Core"
+url: "https://github.com/bklugah/MBCT-Core"
+abstract: >-
+  Desktop and command-line software for reproducible multimodal brain-map characterization through network correspondence, functional decoding, PET and AHBA association, spatial-null inference, and structured exports.
+license: GPL-3.0
+version: "1.2.1"
+date-released: "2026-12-09"
+keywords:
+  - neuroimaging
+  - reproducibility
+  - brain visualization
+  - brain networks

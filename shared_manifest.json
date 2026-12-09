@@ -1,0 +1,19 @@
+{
+  "schema": "mbct-shared-ui-manifest/1",
+  "name": "mbct-shared-ui",
+  "version": "1.1.0",
+  "canonical_workspace": "three_projects/shared_ui",
+  "policy": "Canonical sources are hash-locked and synchronized; application repositories never edit shared files independently.",
+  "files": {
+    "about_dialog.py": "a5ae83a80b38968e264fe56f1d27037a2929dc6c53c92dded98edd244e2943db",
+    "anatomy_lookup.py": "c4f892f616c6fa7afbbc7bac2fe7236fa1c81fa7df70f0a0b90375894a20ec16",
+    "assets/logo1_icon.png": "6f4ad0ddc61f4d05894487112847b55ff6e67fdce550a7ddb89b3fc0f22fb0cb",
+    "assets/logo1_small.png": "0a7d2e5fda653df368756328a76ad3cc6862280f99173dbbb10d88e3612509f3",
+    "assets/logo2_icon.png": "3f318b68e20329c8fd000b2080f12a8b9698de1dfec4e169c0d9bf01d79af446",
+    "assets/logo2_small.png": "fa36c7f4914cade1815391af47aa0f373ccb498d976764e00d5efa6e01a28c0f",
+    "build_common.py": "5da108d15386881f6b7cd1f58ac0b26d9c1d8fc3ab135b1311ee7055827cb505",
+    "paths.py": "1fc3042c5430acddefe6052c8fe087e49ab37e0ec98369b2c94410063ca66195",
+    "theme_manager.py": "30e3bd0f16ebaaaa1063c5e991fe71214fb507906517ade7c0dc86710622eba4",
+    "whitematter_lookup.py": "585d96e97ec2f8f0c47f8a84e617366d00161699e4ec493857b1822a93cb58fa"
+  }
+}
