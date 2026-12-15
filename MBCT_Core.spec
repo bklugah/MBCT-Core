@@ -1,4 +1,4 @@
-# Build from the repository root: pyinstaller MBCT_Core.spec --clean --noconfirm
+# Klugah-Brown 2026
 import os
 import sys
 from pathlib import Path
